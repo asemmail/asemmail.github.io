@@ -1,0 +1,193 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  background-color: #0f172a;
+  color: #f8fafc;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.navbar {
+  border-bottom: 1px solid #1e293b;
+  padding: 18px 0;
+  position: sticky;
+  top: 0;
+  background-color: rgba(15, 23, 42, 0.95);
+}
+
+.nav-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #f8fafc;
+  text-decoration: none;
+}
+
+.logo span {
+  color: #38bdf8;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+nav a {
+  color: #cbd5e1;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+nav a:hover {
+  color: #ffffff;
+}
+
+.hero {
+  padding: 88px 0 72px;
+  text-align: center;
+}
+
+.tag {
+  display: inline-block;
+  background-color: #1e293b;
+  color: #38bdf8;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  margin-bottom: 18px;
+}
+
+h1 {
+  font-size: 2.5rem;
+  line-height: 1.2;
+  max-width: 720px;
+  margin: 0 auto 16px;
+}
+
+.subtitle {
+  color: #94a3b8;
+  max-width: 580px;
+  margin: 0 auto 28px;
+  font-size: 1.05rem;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn-primary,
+.btn-secondary,
+.btn-sm {
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.btn-primary {
+  background-color: #38bdf8;
+  color: #0f172a;
+  padding: 12px 22px;
+}
+
+.btn-secondary {
+  border: 1px solid #334155;
+  color: #f8fafc;
+  padding: 12px 22px;
+}
+
+.btn-sm {
+  background-color: #38bdf8;
+  color: #0f172a;
+  padding: 7px 14px;
+  font-size: 0.9rem;
+}
+
+.section {
+  padding: 68px 0;
+}
+
+.alt-bg {
+  background-color: #111c33;
+}
+
+h2 {
+  font-size: 1.8rem;
+  margin-bottom: 28px;
+  text-align: center;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.card h3 {
+  margin: 10px 0 8px;
+  font-size: 1.15rem;
+}
+
+.card p {
+  color: #cbd5e1;
+  font-size: 0.95rem;
+}
+
+.badge {
+  font-size: 0.75rem;
+  color: #38bdf8;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.project-card a {
+  display: inline-block;
+  margin-top: 14px;
+  color: #38bdf8;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.contact-box {
+  text-align: center;
+}
+
+.contact-box p {
+  color: #94a3b8;
+  margin-bottom: 22px;
+}
+
+.footer {
+  border-top: 1px solid #1e293b;
+  padding: 24px 0;
+  text-align: center;
+  color: #64748b;
+  font-size: 0.9rem;
+}

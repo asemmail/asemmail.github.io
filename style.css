@@ -17,14 +17,17 @@ body {
   padding: 0 20px;
 }
 
+.header,
 .navbar {
   border-bottom: 1px solid #1e293b;
   padding: 18px 0;
   position: sticky;
   top: 0;
   background-color: rgba(15, 23, 42, 0.95);
+  z-index: 10;
 }
 
+.nav,
 .nav-content {
   display: flex;
   justify-content: space-between;
@@ -42,19 +45,22 @@ body {
   color: #38bdf8;
 }
 
-nav {
+nav,
+.nav-links {
   display: flex;
   gap: 20px;
   align-items: center;
 }
 
-nav a {
+nav a,
+.nav-links a {
   color: #cbd5e1;
   text-decoration: none;
   font-size: 0.95rem;
 }
 
-nav a:hover {
+nav a:hover,
+.nav-links a:hover {
   color: #ffffff;
 }
 
@@ -96,17 +102,25 @@ h1 {
 
 .btn-primary,
 .btn-secondary,
-.btn-sm {
+.btn-sm,
+.hero-actions a {
+  display: inline-block;
   text-decoration: none;
   border-radius: 8px;
   font-weight: 600;
   transition: 0.2s ease;
 }
 
-.btn-primary {
+.btn-primary,
+.hero-actions a {
   background-color: #38bdf8;
   color: #0f172a;
   padding: 12px 22px;
+}
+
+.btn-primary:hover,
+.hero-actions a:hover {
+  background-color: #0ea5e9;
 }
 
 .btn-secondary {
@@ -149,6 +163,11 @@ h2 {
   padding: 24px;
 }
 
+.project-card {
+  display: flex;
+  flex-direction: column;
+}
+
 .card h3 {
   margin: 10px 0 8px;
   font-size: 1.15rem;
@@ -166,13 +185,44 @@ h2 {
   letter-spacing: 0.05em;
 }
 
-.project-card a {
+.card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: auto;
+  padding-top: 18px;
+}
+
+.card-actions a {
   display: inline-block;
-  margin-top: 14px;
-  color: #38bdf8;
-  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 8px;
   font-weight: 600;
-  font-size: 0.9rem;
+  font-size: 0.85rem;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+.card-actions a:first-child {
+  background-color: #38bdf8;
+  color: #0f172a;
+  border: 1px solid #38bdf8;
+}
+
+.card-actions a:first-child:hover {
+  background-color: #0ea5e9;
+  border-color: #0ea5e9;
+}
+
+.card-actions a:last-child {
+  background-color: transparent;
+  color: #f8fafc;
+  border: 1px solid #334155;
+}
+
+.card-actions a:last-child:hover {
+  border-color: #38bdf8;
+  color: #38bdf8;
 }
 
 .contact-box {
